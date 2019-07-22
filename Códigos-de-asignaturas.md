@@ -256,6 +256,7 @@ Para buscar de forma ágil puedes pulsar `ctrl + F` y buscar el cógido o el nom
 | **RINF** | Recuperación de información |
 | **RSC** | Redes y sistemas complejos |
 | **SCD** | Sistemas concurrentes y distribuidos |
+| **SCGC** | Sistemas cooperativos y gestión de contenidos |
 | **SE** | Sistemas empotrados |
 | **SG** | Sistemas gráficos |
 | **SIBW** | Sistemas de informacion basados en web |
