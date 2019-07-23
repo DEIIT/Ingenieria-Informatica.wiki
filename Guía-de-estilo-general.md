@@ -105,8 +105,26 @@ int main() {
 
 ## IMÁGENES
 
-- Deben tener la mayor resolución posible y estar subidas a imgur.
-- Una pull request con imágenes recibirá unos links correctos a dichas imágenes que tendrá que reemplazar antes de ser aprobada.
+- Deben tener la mayor resolución posible, en formato `.png` preferentemente.
+- Se recomienda darles un nombre lo más descriptivo posible, ya sea por su contenido o por el punto en el que se encuentran.
+- Deben incluirse en un directorio específico para imágenes dentro del mismo directorio en el que se encuentre el archivo que las utiliza.
+  - Se recomienda que dicho directorio de imágenes se llame `.img` para crear una consistencia con el resto de asignaturas.
+
+Ejemplo de árbol de directorios con directorio de imágenes:
+
+```
+.
+└── Fundamentos del software
+│   └── Prácticas
+│       ├── .img
+│       │   └── practica0_apartado2.png
+│       │   └── diagrama_gcc.png
+│       ├── Práctica 0 - Introducción a Unix y Linux.md
+│       ├── Práctica 1 - Órdenes básicas de Unix Linux.md
+│       ├── Práctica 2 - Permisos y redirecciones.md
+│       └── Práctica 3 - Variables, alias, órdenes de búsqueda y guiones.md
+└── README.md
+```
 
 # NORMAS ESPECÍFICAS A LA WIKI
 
